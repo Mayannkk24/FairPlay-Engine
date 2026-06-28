@@ -1,0 +1,35 @@
+audit_task:
+  description: >
+    Analyze the raw billing payload provided:
+    ---
+    {bill_text}
+    ---
+    Parse out the provider name, service type (e.g., Internet, Gym, Mobile), estimated location, total cost, and a list of specific target fees/rate-hikes to attack.
+  expected_output: >
+    A structured schema detailing provider metadata and targeted billing points.
+  agent: document_auditor
+
+research_task:
+  description: >
+    Read the extracted audit metadata. Identify the service type, current provider, and user location.
+    Search the live web for alternative provider pricing plans, current promotions, or introductory deals available in that market.
+  expected_output: >
+    A targeted competitive breakdown detailing competitor name, plan cost, and source URL link.
+  agent: market_researcher
+
+legal_lookup_task:
+  description: >
+    Evaluate the provider type and location from previous contexts. Identify 2-3 specific regulatory consumer protections, fee-waiver arguments, or corporate policy standard exceptions that can serve as conversational leverage.
+  expected_output: >
+    A list of distinct regulatory or consumer policy leverage talking points.
+  agent: fine_print_detective
+
+negotiation_strategy_task:
+  description: >
+    Synthesize all accumulated context. Draft a comprehensive Cost-Saving Package containing:
+    1. A formal written dispute/negotiation email or letter addressed to the provider.
+    2. A step-by-step phone script the user can read directly to a customer retention agent.
+    Ensure all competitor prices and overcharge points are dynamically and naturally woven into the scripts.
+  expected_output: >
+    A final actionable package markdown containing a complete dispute email draft and a detailed customer retention telephone script.
+  agent: negotiator_agent
