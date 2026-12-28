@@ -178,6 +178,28 @@ FairPlay-Engine/
 - **Frontend & Charts:** `streamlit` (multi-page `st.navigation`), `altair`, `pandas`
 
 ---
+ ## Quick Execution Steps
+ 
+ # 1. Clone & Navigate
+git clone [https://github.com/your-username/FairPlay-Engine.git](https://github.com/your-username/FairPlay-Engine.git)
+cd FairPlay-Engine
+
+# 2. Virtual Environment Setup (Windows)
+python -m venv venv
+.\venv\Scripts\activate
+
+# 2. Virtual Environment Setup (macOS/Linux)
+# python3 -m venv venv && source venv/bin/activate
+
+# 3. Dependencies & App Launch
+pip install -r requirements.txt
+streamlit run app.py
+
+## Local Environment Schema (.env)
+GEMINI_API_KEY=your_gemini_api_key_here
+TAVILY_API_KEY=your_tavily_api_key_here
+OPENAI_MODEL_NAME=gemini/gemini-1.5-pro
+OPENAI_API_KEY=mock-key-to-pass-internal-framework-validation
 
 <div align="center">
 
